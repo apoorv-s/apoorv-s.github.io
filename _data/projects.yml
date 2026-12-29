@@ -1,9 +1,9 @@
 SelectedProject:
-  - title: Data Assimilation using Shock Position-based Observations
+  - title: Probabilistic Assimilation of Geometric Feature Observations
     institution: Stanford University
-    dates: January 2025 - Present
-    papers: (Ongoing)
-    description: The research focuses on developing a data assimilation framework that utilizes shock position-based observations to estimate the state and parameters of systems governed by hyperbolic conservation laws. The framework addresses the challenges posed by the discontinuous nature of shock waves and the limited information provided by shock position observations, aiming to enhance the accuracy and efficiency of data assimilation in such systems.
+    dates: January 2025 - October 2026
+    papers: (Submitted)
+    description: Development of a data assimilation framework for state and parameter estimation using geometric observations such as shock positions, addressing the challenges of discontinuities and limited observational information.
     advisors:
       - advisor1:
         advisorName: Prof. Wei Kang
@@ -11,11 +11,12 @@ SelectedProject:
       - advisor2:
         advisorName: Prof. Daniel Tartakovsky
         advisorLink: https://profiles.stanford.edu/daniel-tartakovsky
-    projectPicture: assets/images/projects/ShockDA.jpg
+    projectPicture: assets/images/projects/ShockDA.gif
 
   - title: Improving Particle Filters using Deep Probabilistic Models
     institution: Stanford University
     dates: January 2024 - May 2026
+    papers: (Submitted)
     description: The research centers on utilizing learned deep probabilistic models to enhance the efficiency of particle filters by addressing the well-known issue of filter divergence in high-dimensional state spaces.
     advisors:
       - advisor1:

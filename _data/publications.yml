@@ -1,6 +1,14 @@
 JournalPapers:
-  - title: Computable Kinetic Defect Measure for Scalar Hyperbolic Conservation Laws (2026)
-    authors: Apoorv Srivastava, Daniel M Tartakovsky
+  - title: Probabilistic Assimilation of Geometric Feature Observations (2026, Submitted)
+    authors: Apoorv Srivastava, Wei Kang, Daniel M. Tartakovsky
+    JournalName: SIAM Journal on Scientific Computing
+
+  - title: "Learning to Bias: Machine Learning-Enhanced Particle Filters (2026, Submitted)"
+    authors: Apoorv Srivastava, Eric Darve
+    JournalName: Transactions on Machine Learning Research
+
+  - title: Computable Kinetic Defect Measure for Hyperbolic Scalar Conservation Laws (2026)
+    authors: Apoorv Srivastava, Daniel M. Tartakovsky
     link: https://doi.org/10.1016/j.jcp.2026.115181
     JournalName: Journal of Computational Physics
 
@@ -9,18 +17,28 @@ JournalPapers:
     link: https://doi.org/10.1137/24M1720159
     JournalName: SIAM Journal on Scientific Computing
 
-  - title: High-precision geosteering via reinforcement learning and particle filters (2025)
-    authors: Ressi Bonti Muhammad, Apoorv Srivastava, Sergey Alyaev, Reidar Brumer Bratvold, Daniel M Tartakovsky
+  - title: High-Precision Geosteering via Reinforcement Learning and Particle Filters (2025)
+    authors: Ressi Bonti Muhammad, Apoorv Srivastava, Sergey Alyaev, Reidar Brumer Bratvold, Daniel M. Tartakovsky
     link: https://doi.org/10.1007/s10596-025-10352-y
     JournalName: Computational Geosciences
 
-  - title: Enhancing Geosteering With AI - Integrating a Decision-Making Robot Into a Cloud-Based Environment and Benchmarking Against Human Experts (2024)
+  - title: "Geosteering Robot Powered by Multiple Probabilistic Interpretation and Artificial Intelligence: Benchmarking Against Human Experts (2025)"
+    authors: Ressi Bonti Muhammad, Yasaman Cheraghi, Sergey Alyaev, Apoorv Srivastava, Reidar Brumer Bratvold
+    link: https://doi.org/10.2118/218444-PA
+    JournalName: SPE Journal
+
+  - title: "Uncertainty-Aware Well Placement: Simulator-Verified Dual-Network Reinforcement Learning Approach Meets Particle Filters (2025)"
+    authors: Hibat Errahmen Djecta, Sergey Alyaev, Kristian Fossum, Reidar B. Bratvold, Ressi Bonti Muhammad, Apoorv Srivastava
+    link: https://doi.org/10.1007/978-3-031-97554-7_14
+    JournalName: International Conference on Computational Science (ICCS) Workshops
+
+  - title: "Enhancing Geosteering With AI: Integrating a Decision-Making Robot Into a Cloud-Based Environment and Benchmarking Against Human Experts (2024)"
     authors: Ressi Bonti Muhammad, Yasaman Cheraghi, Sergey Alyaev, Apoorv Srivastava, Reidar Brumer Bratvold
     link: https://doi.org/10.2118/218444-MS
     JournalName: SPE Norway Subsurface Conference, Bergen, Norway
 
-  - title: Feature-informed data assimilation (2023)
-    authors: Apoorv Srivastava, Wei Kang, Daniel M. Tartakovsky 
+  - title: Feature-Informed Data Assimilation (2023)
+    authors: Apoorv Srivastava, Wei Kang, Daniel M. Tartakovsky
     link: https://doi.org/10.1016/j.jcp.2023.112499
     GiithubRepoLink: https://github.com/apoorv-s/FIDA
     JournalName: Journal of Computational Physics
@@ -29,39 +47,32 @@ JournalPapers:
     authors: Arka P. Reksowardojo, Gennaro Senatore, Apoorv Srivastava, Chris Carroll, Ian F. C. Smith
     link: https://doi.org/10.1016/j.ijsolstr.2022.111629
     JournalName: International Journal of Solids and Structures 252, 111629
-  
+
   - title: Design and control of a prototype structure that adapts to loading through large shape changes (2020)
     authors: Arka P. Reksowardojo, Gennaro Senatore, Apoorv Srivastava, Ian F. C. Smith, Henry Unterreiner, Chris Carroll
     link: https://doi.org/10.1016/j.ifacol.2020.12.1596
     JournalName: IFAC-PapersOnLine 53 (2), 8377-8382
 
 ConferencePresentations:
-  - title: Feature-Informed Data Assimilation - Making sense of binary-sensor observation
-    ConferenceName: SIAM Conference on Control and Its Applications (CT25)
+  - title: "Feature-Informed Data Assimilation: Making sense of binary-sensor observation"
+    ConferenceName: SIAM Conference on Control and Its Applications (SIAM CT25)
     ConferenceLink: https://www.siam.org/conferences-events/past-event-archive/ct25/
 
   - title: Improving Particle Filters Using Deep Probabilistic Models
-    ConferenceName: SIAM Conference on Computational Science and Engineering (CSE25)
+    ConferenceName: SIAM Conference on Computational Science and Engineering (SIAM CSE25)
     ConferenceLink: https://www.siam.org/conferences-events/past-event-archive/cse25/
-    
+
+  - title: "Feature-Informed Data Assimilation: Making sense of binary-sensor observation"
+    ConferenceName: MA Seminar, Naval Postgraduate School (Invited talk)
+
   - title: Feature-Informed Data Assimilation - Making sense of binary-sensor observation
-    ConferenceName: 1st SIAM Northern and Central California Sectional Conference (NCC24)
+    ConferenceName: 1st SIAM Northern and Central California Sectional Conference (SIAM NCC24)
     ConferenceLink: https://sites.google.com/view/siam-ncc/siam-ncc-conference-2024?authuser=0/
 
   - title: Inference of Neuroactivity from Measurements of Nutrient Concentration
-    ConferenceName: 17th U.S. National Congress on Computational Mechanics
+    ConferenceName: 17th U.S. National Congress on Computational Mechanics (USNCCM17)
     ConferenceLink: https://17.usnccm.org/
 
-# Conferences:
-#   Title: Conferences Papers and Presentations
-#   Description: 
-#   YearWise:
-    # - Year: 2021
-    #   sub:
-    #     - Details: Active Structures
-    # - Year: 2022
-    #   sub:
-    #     - Details: More Active Structures
 
 # Other:
 #   Title: Others Reports

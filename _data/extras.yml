@@ -2,6 +2,13 @@ ManagerialExp:
   Title: Experiences
   Description: 
   sub:
+  - Position: Machine Learning Intern
+    Organization: GM Autonomy, Sunnyvale CA
+    StartDate: June 2026
+    EndDate: September 2026
+    Description: >
+      Machine learning intern at <a href='https://www.gm.com/'>General Motors (Cruise)</a>, working on offboard perception for autonomous driving.
+
   - Position: Quantitative Research Intern
     Organization: Qube Research & Technologies, London UK
     StartDate: June 2025
